@@ -1,50 +1,32 @@
-# SigmaOS-SigmaOS-aria2 Component Wiki
+# SigmaOS-aria2 Component Wiki
 
-## Overview
-SigmaOS-SigmaOS-aria2 provides No GitHub description is set; component scope remains unclassified. for the SigmaOS operating system. It demonstrates the subsystem and integration within the SigmaOS ecosystem, following the principles of clear abstraction and deterministic initialization.
+SigmaOS integration for aria2 download accelerator: package management, config deployment, and CLI helpers
 
-## Principles
-- Single Responsibility
-- SigmaOS-aria2 Abstraction
-- Fail-Fast on SigmaOS-aria2 Initialization Errors
-- Deterministic SigmaOS-aria2 Setup
-- Clear Abstraction Over SigmaOS-aria2 APIs
-- Composition over Inheritance for SigmaOS-aria2 extensions
+## Component contract
 
-## Architecture
-SigmaOS-SigmaOS-aria2 follows a SigmaOS-aria2 pattern:
-- **SigmaOS-aria2 Core**: Provides SigmaOS-aria2 support, SigmaOS-aria2 management, and SigmaOS-aria2 tracking
-- **Management**: Supports SigmaOS-aria2 management, SigmaOS-aria2 configuration, and SigmaOS-aria2 lifecycle
-- **Tracking**: Supports SigmaOS-aria2 status, SigmaOS-aria2 tracking, and SigmaOS-aria2 lifecycle
-- **Error Handling**: Fail-fast on invalid SigmaOS-aria2 configurations or unsupported SigmaOS-aria2 types
+- **Provides:** app-manager:aria2
+- **Maturity:** Implemented
+- **Language:** shell
 
-## API
-The component provides the following public APIs:
--  - Manage a SigmaOS-aria2 by given configuration
--  - Register a SigmaOS-aria2 by given name
--  - Get SigmaOS-aria2 status and SigmaOS-aria2 availability
--  - Track SigmaOS-aria2 management and SigmaOS-aria2 tracking
-- Error types for SigmaOS-aria2 failure scenarios or unsupported SigmaOS-aria2 types
+## Engineering principles
 
-## Test Structure (Arrange-Act-ASSERT)
-All tests follow the AAA pattern:
-1. **Arrange**: Set up test environment with specific SigmaOS-aria2 configuration
-2. **Act**: Execute the code under test (SigmaOS-aria2 init, SigmaOS-aria2 management)
-3. **Assert**: Verify the expected SigmaOS-aria2 results
+SigmaOS components follow fleet-wide rules: single responsibility,
+fail-fast errors, secure defaults, SOLID/GRASP, DRY/KISS/YAGNI,
+AAA + FIRST testing, SigmaOS identity only, GPL-3.0-or-later, and
+`#![forbid(unsafe_code)]` outside kernel/driver modules.
 
-Example:
+## Development & verification
 
+- Run the build/test/lint gates documented in `AGENTS.md` and `README.md`
+  before committing (e.g. `cargo build`, `cargo test`,
+  `cargo clippy -- -D warnings`, `cargo fmt --check` for Rust crates).
+- Agents must read `.agents/skills/sigmaos-aria2-maintenance/SKILL.md` before changing code, tests, manifests, or docs.
 
-## Development
-- Follows Rust best practices with 
-- SigmaOS-aria2 initialization is best-effort; gracefully degrades on unsupported configurations
-- Comprehensive error types for all SigmaOS-aria2 failure scenarios
-- Unit tests provided for SigmaOS-aria2 management and configuration
-- Integration tests for full SigmaOS-aria2 system with actual SigmaOS-aria2 integration
+## See Also
 
-## TODO
-- Add support for additional SigmaOS-aria2 types
-- Expand SigmaOS-aria2 capabilities (SigmaOS-aria2 features, SigmaOS-aria2 configurations, SigmaOS-aria2 tracking)
-- Add lifecycle features (SigmaOS-aria2 tracking, SigmaOS-aria2 lifecycle, SigmaOS-aria2 propagation)
-- Create integration tests with actual SigmaOS-aria2 systems and SigmaOS-aria2 integration
-- Implement SigmaOS-aria2 persistence and SigmaOS-aria2 state management
+- [Home](Home.md)
+- [SigmaOS connector](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet registry and hub
+
+---
+
+*This page summarizes registry metadata; implementation status is established from the component repository's source, CI, and release evidence.*
