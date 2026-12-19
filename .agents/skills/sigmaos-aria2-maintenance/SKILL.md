@@ -1,6 +1,6 @@
 ---
 name: sigmaos-aria2-maintenance
-description: Maintain SigmaOS-aria2 (system): SigmaOS integration for aria2 download accelerator: package management, config deployment, and CLI helpers.
+description: "Maintain SigmaOS-aria2 (system): SigmaOS integration for aria2 download accelerator: package management, config deployment, and CLI helpers."
 ---
 
 # SigmaOS-aria2 Maintenance & Parity Skill
