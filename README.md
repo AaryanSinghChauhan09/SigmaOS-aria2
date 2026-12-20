@@ -1,6 +1,6 @@
 # SigmaOS-aria2
 
-No GitHub description is set; component scope remains unclassified.
+SigmaOS integration for aria2 download accelerator: package management, config deployment, and CLI helpers.
 
 - **Category:** Networking
 - **Engine:** network_tool
