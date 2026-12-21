@@ -1,40 +1,20 @@
-# SigmaOS-aria2 Component Wiki
+# SigmaOS-aria2
+
+SigmaOS integration for aria2 download accelerator: package management, config deployment, and CLI helpers.
 
 ## Overview
-SigmaOS-aria2 provides component for the SigmaOS operating system. It demonstrates the subsystem and integration within the SigmaOS ecosystem, following the principles of clear abstraction and deterministic initialization.
 
-## Principles
-- **Single Responsibility**: Each component has a single well-defined purpose
-- **SigmaOS-aria2 Abstraction**: Clear abstraction over the component's APIs and functionality
-- **Fail-Fast on SigmaOS-aria2 Initialization Errors**: Fail-fast principle for initialization errors
-- **Deterministic SigmaOS-aria2 Setup**: Deterministic initialization and configuration
-- **Clear Abstraction Over SigmaOS-aria2 APIs**: Well-defined, clear APIs
-- **Composition over Inheritance for SigmaOS-aria2 extensions**: Use composition patterns for extensions
+`SigmaOS-aria2` is a SigmaOS component repository. It follows the fleet-wide
+engineering principles: single responsibility, fail-fast errors, secure
+defaults, and SigmaOS identity only.
 
-## Architecture
-SigmaOS-aria2 follows a SigmaOS-aria2 pattern:
-- **SigmaOS-aria2 Core**: Provides SigmaOS-aria2 support, SigmaOS-aria2 management, and SigmaOS-aria2 tracking
-- **Management**: Supports SigmaOS-aria2 management, SigmaOS-aria2 configuration, and SigmaOS-aria2 lifecycle
-- **Tracking**: Supports SigmaOS-aria2 status, SigmaOS-aria2 tracking, and SigmaOS-aria2 lifecycle
-- **Error Handling**: Fail-fast on invalid SigmaOS-aria2 configurations or unsupported SigmaOS-aria2 types
+## Component Contract
 
-## API
-The component provides the following public APIs:
-- Manage a SigmaOS-aria2 by given configuration
-- Register a SigmaOS-aria2 by given name
-- Get SigmaOS-aria2 status and SigmaOS-aria2 availability
-- Track SigmaOS-aria2 management and SigmaOS-aria2 tracking
-- Error types for SigmaOS-aria2 failure scenarios or unsupported SigmaOS-aria2 types
+See `COMPONENT.toml` for the machine-readable contract (`provides`,
+`depends_on`, maturity). See `AGENTS.md` for agent/contributor rules.
+See `STATUS.md` for current state and next steps.
 
-## Test Structure (Arrange-Act-ASSERT)
-All tests follow the AAA pattern:
-1. **Arrange**: Set up test environment with specific SigmaOS-aria2 configuration
-2. **Act**: Execute the code under test (SigmaOS-aria2 init, SigmaOS-aria2 management)
-3. **Assert**: Verify the expected SigmaOS-aria2 results
+## See Also
 
-## Development
-- Follows best practices with clear abstraction boundaries
-- SigmaOS-aria2 initialization is best-effort; gracefully degrades on unsupported configurations
-- Comprehensive error types for all SigmaOS-aria2 failure scenarios
-- Unit tests provided for SigmaOS-aria2 management and configuration
-- Integration tests for full SigmaOS-aria2 system with actual SigmaOS-aria2 integration
+- [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet connector and registry
+- [SigmaOS-meta](https://github.com/AaryanSinghChauhan09/SigmaOS-meta) — fleet tooling and registry source
