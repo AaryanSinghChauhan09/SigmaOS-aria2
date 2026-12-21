@@ -18,8 +18,7 @@ AAA + FIRST testing, SigmaOS identity only, GPL-3.0-or-later, and
 ## Development & verification
 
 - Run the build/test/lint gates documented in `AGENTS.md` and `README.md`
-  before committing (e.g. `cargo build`, `cargo test`,
-  `cargo clippy -- -D warnings`, `cargo fmt --check` for Rust crates).
+  before committing (run `./test.sh`).
 - Agents must read `.agents/skills/sigmaos-aria2-maintenance/SKILL.md` before changing code, tests, manifests, or docs.
 
 ## See Also
