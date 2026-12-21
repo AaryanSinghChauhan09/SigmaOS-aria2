@@ -4,7 +4,7 @@ SigmaOS integration for aria2 download accelerator: package management, config d
 
 ## Overview
 
-`SigmaOS-aria2` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-aria2` — SigmaOS integration for aria2 download accelerator: package management, config deployment, and CLI helpers. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, and SigmaOS identity only.
 
