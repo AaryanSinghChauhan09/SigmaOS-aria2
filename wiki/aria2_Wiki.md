@@ -4,7 +4,7 @@ SigmaOS integration for aria2 download accelerator: package management, config d
 
 ## Component contract
 
-- **Provides:** app-manager:aria2
+- **Provides:** `app-manager:aria2`
 - **Maturity:** Implemented
 - **Language:** shell
 
