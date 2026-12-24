@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS integration for aria2 download accelerator: package management, config deployment, and CLI helpers.
+- **Description:** Integration for aria2 download accelerator: package management, config deployment, and CLI helpers.
 - **Working State:** **Implemented (Tests Missing/Unverified)**
 - **Component Metadata:** Name `SigmaOS-aria2` · Version `0.1.0` · Kind `network_tool` · Category `Networking`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

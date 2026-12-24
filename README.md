@@ -1,6 +1,6 @@
 # SigmaOS-aria2
 
-- **Description:** SigmaOS integration for aria2 download accelerator: package management, config deployment, and CLI helpers.
+- **Description:** Integration for aria2 download accelerator: package management, config deployment, and CLI helpers.
 - **Language:** shell · **Maturity:** Implemented
 - **Implementation:** No source files detected yet (meta/docs scaffold)
 - **Tests:** none detected

@@ -1,10 +1,10 @@
 # SigmaOS-aria2
 
-SigmaOS integration for aria2 download accelerator: package management, config deployment, and CLI helpers.
+Integration for aria2 download accelerator: package management, config deployment, and CLI helpers.
 
 ## Overview
 
-`SigmaOS-aria2` — SigmaOS integration for aria2 download accelerator: package management, config deployment, and CLI helpers. It follows the fleet-wide
+`SigmaOS-aria2` — Integration for aria2 download accelerator: package management, config deployment, and CLI helpers. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, and SigmaOS identity only.
 

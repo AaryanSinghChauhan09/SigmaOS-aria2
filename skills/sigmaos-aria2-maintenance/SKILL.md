@@ -13,7 +13,7 @@ Use this skill whenever modifying `SigmaOS-aria2` code, tests, manifests, or doc
 |-------|-------|
 | **Name** | `SigmaOS-aria2` |
 | **Kebab** | `aria2` |
-| **Description** | SigmaOS integration for aria2 download accelerator: package management, config deployment, and CLI helpers. |
+| **Description** | Integration for aria2 download accelerator: package management, config deployment, and CLI helpers. |
 | **Version** | 0.1.0 |
 | **Kind** | component |
 | **Category** | Utilities |
